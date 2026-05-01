@@ -1,0 +1,23 @@
+# Monkey C / Garmin build outputs
+bin/
+*.prg
+*.prg.debug.xml
+*.iq
+
+# Developer key — never commit
+*.der
+developer_key.der
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs / temp
+*.log
+*.tmp
